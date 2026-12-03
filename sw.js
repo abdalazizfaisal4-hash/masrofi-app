@@ -1,6 +1,6 @@
 // يعرض النسخة المحفوظة فورًا كي يعمل التطبيق دون إنترنت، ويحدّثها في الخلفية للتشغيل التالي.
 // لا يلمس بيانات المصروفات: هي في localStorage على الجهاز، ولا تمر من هنا.
-var CACHE = 'masrofi-91f8bcf683';
+var CACHE = 'masrofi-a47f5c13f7';
 var FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', function (event) {
